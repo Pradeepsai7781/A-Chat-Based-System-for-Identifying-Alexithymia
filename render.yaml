@@ -1,0 +1,26 @@
+# Render deployment configuration
+services:
+  # Backend API
+  - type: web
+    name: alexithymia-api
+    env: node
+    buildCommand: npm install
+    startCommand: node server/index.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: PORT
+        value: 5000
+      - key: FRONTEND_URL
+        sync: false
+    healthCheckPath: /api/health
+
+  # MongoDB (if using Render's MongoDB)
+  # Alternatively, use MongoDB Atlas
+databases:
+  - name: alexithymia-db
+    databaseName: alexithymia-chatbot
+    user: alexithymia
+
