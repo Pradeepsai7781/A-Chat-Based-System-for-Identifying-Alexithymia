@@ -1,4 +1,4 @@
-# Alexithymia Chatbot 🤖💬
+# Alexithymia Chatbot 
 
 A conversational AI chatbot that detects signs of Alexithymia (difficulty identifying and describing emotions) and provides supportive emotional guidance through natural language interaction.
 
@@ -6,7 +6,7 @@ A conversational AI chatbot that detects signs of Alexithymia (difficulty identi
 ![Node](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg)
 ![React](https://img.shields.io/badge/react-18.x-61dafb.svg)
 
-## 📋 Table of Contents
+##  Table of Contents
 
 - [Overview](#overview)
 - [Features](#features)
@@ -22,7 +22,7 @@ A conversational AI chatbot that detects signs of Alexithymia (difficulty identi
 - [Contributing](#contributing)
 - [License](#license)
 
-## 🎯 Overview
+##  Overview
 
 Alexithymia is a psychological condition where individuals struggle to identify and describe their emotions. This project provides:
 
@@ -46,7 +46,7 @@ Alexithymia is a psychological condition where individuals struggle to identify 
 - ❌ Not a replacement for professional therapy
 - ❌ Not medical advice
 
-## ✨ Features
+##  Features
 
 ### Core Functionality
 
@@ -64,13 +64,13 @@ Alexithymia is a psychological condition where individuals struggle to identify 
 
 ### User Interface
 
-- 💬 Modern chat interface
-- 📊 Real-time score display
-- 📈 Progress charts with Chart.js
-- 🎨 Beautiful gradient design
-- 📱 Fully responsive (mobile-friendly)
+-  Modern chat interface
+-  Real-time score display
+-  Progress charts with Chart.js
+-  Beautiful gradient design
+-  Fully responsive (mobile-friendly)
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 ### Backend
 
@@ -93,7 +93,7 @@ Alexithymia is a psychological condition where individuals struggle to identify 
 - **Deployment Options**: Vercel, Render, Heroku, Netlify
 - **Version Control**: Git
 
-## 🏗 System Architecture
+## System Architecture
 
 ```
 ┌─────────────┐         ┌──────────────┐         ┌─────────────┐
@@ -124,7 +124,7 @@ Alexithymia is a psychological condition where individuals struggle to identify 
 8. **Storage** → Save to MongoDB (if configured)
 9. **Response** → Return to frontend with scores
 
-## 📥 Installation
+##  Installation
 
 ### Prerequisites
 
@@ -197,7 +197,7 @@ docker-compose up -d
 # Access at http://localhost:5000
 ```
 
-## 🚀 Usage
+##  Usage
 
 ### For End Users
 
@@ -228,7 +228,7 @@ Bot: [CRISIS] "I'm concerned about your safety. Please reach out immediately:
 🇺🇸 National Suicide Prevention Lifeline: 988..."
 ```
 
-## 📚 API Documentation
+##  API Documentation
 
 ### Endpoints
 
@@ -304,7 +304,7 @@ Get user statistics and progress.
 }
 ```
 
-## 🌐 Deployment
+##  Deployment
 
 ### Option 1: Vercel (Recommended for Backend)
 
@@ -348,7 +348,7 @@ npm run build
 
 Or use `netlify.toml` for automatic deployment.
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 alexithymia-chatbot/
@@ -390,7 +390,7 @@ alexithymia-chatbot/
 └── README.md
 ```
 
-## 🔬 Research & Evaluation
+##  Research & Evaluation
 
 ### Metrics
 
@@ -425,7 +425,7 @@ If publishing research:
 - Correlation (Pearson/Spearman) with TAS-20
 - User feedback and satisfaction scores
 
-## 🔒 Privacy & Ethics
+##  Privacy & Ethics
 
 ### Privacy Measures
 
@@ -452,7 +452,7 @@ For production deployment:
 - Consult legal counsel
 - Consider HIPAA if handling health data
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions welcome! Please:
 
@@ -470,24 +470,24 @@ Contributions welcome! Please:
 - Test on multiple browsers
 - Check for linter errors
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - **node-nlp** for NLP processing
 - **Chart.js** for data visualization
 - Toronto Alexithymia Scale (TAS-20) for research foundation
 - Mental health professionals for guidance
 
-## 📞 Contact & Support
+##  Contact & Support
 
 - **Issues**: [GitHub Issues](https://github.com/yourusername/alexithymia-chatbot/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/yourusername/alexithymia-chatbot/discussions)
 - **Email**: your.email@example.com
 
-## 🆘 Crisis Resources
+##  Crisis Resources
 
 If you or someone you know is in crisis:
 
@@ -505,7 +505,7 @@ If you or someone you know is in crisis:
 
 ---
 
-**⚠️ Important Notice:** This tool is for educational and support purposes only. It is NOT a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of qualified health providers with any questions regarding mental health conditions.
+** Important Notice:** This tool is for educational and support purposes only. It is NOT a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of qualified health providers with any questions regarding mental health conditions.
 
-**Made with ❤️ for better emotional awareness**
+**Made with for better emotional awareness**
 
